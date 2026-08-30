@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-08-30T16:41:02.701Z",
+        "reason": "existing site design: styles.css header declares a deliberately plain LeCun-style page; Arial predates this change and was not touched by it"
+      }
+    ]
+  }
+}

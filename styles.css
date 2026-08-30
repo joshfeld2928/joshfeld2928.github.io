@@ -110,10 +110,38 @@ a:visited { color: var(--visited); }
 .entry-meta  { margin: 0 0 4px; font-size: 13px; color: var(--muted); }
 .entry-body  { margin: 0; }
 
+.entry-row {
+  display: flex;
+  align-items: flex-start;   /* logo sits level with its entry title */
+  justify-content: space-between;
+  gap: 16px;
+}
+.entry-row > div { flex: 1 1 auto; min-width: 0; }
+
+/* Fixed 130x40 box so the logos share a right edge despite very different
+   aspect ratios; object-fit keeps each one undistorted inside it. */
+.entry-logo {
+  flex: 0 0 130px;
+  width: 130px;
+  height: 40px;
+  object-fit: contain;
+  object-position: right top;
+}
+
+/* Fifer Lab's 4:3 mark reads much smaller than the wide banners at a shared
+   40px height, so it gets its own box at 2.5x (53x40 -> 133x100). */
+.entry-logo--lg {
+  flex: 0 0 133px;
+  width: 133px;
+  height: 100px;
+}
+
 /* ---------- narrow screens ---------- */
 
 @media (max-width: 640px) {
   .page    { flex-direction: column; }
   .sidebar { flex: 1 1 auto; width: 100%; }
   .sidebar .photo { margin-left: 0; }
+  .entry-logo { flex: 0 0 90px; width: 90px; height: 32px; }
+  .entry-logo--lg { flex: 0 0 107px; width: 107px; height: 80px; }
 }

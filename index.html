@@ -31,40 +31,48 @@
 
   <main class="content">
     <h1>Joshua Feld</h1>
-    <p class="tagline">Data Science Student, University of Rochester</p>
-    <p class="tagline">Interests: Computational Neuroscience, Health Informatics</p>
+    <p class="tagline">B.S. Data Science, University of Rochester</p>
+    <p class="tagline">Data Engineer @ IBM</p>
+    <p class="tagline">Interests: Classical Machine Learning, Agentic AI Evaluation, AI Applications in Medicine and Finance</p>
     <p class="updated">last updated: 2026-08-30</p>
 
     <h2 class="section-bar" id="about">About</h2>
 
     <p>
-      Welcome to my website! My name is Joshua, I am a data science student eager to pursue roles
-      where I can leverage machine learning and mathematical modeling in real world applications
-      such as the betterment of medical practices. Specifically, I have interests in Computational
-      Neuroscience and Health Informatics.
+      Welcome to my website! My name is Joshua, I’m an early career professional with a B.S. in Data Science from the University of Rochester. 
+      My interests lie in the realm of ML, and more broadly, use cases of AI in business and medicine. 
+
     </p>
     <p>
       My projects and research experience span from statistical analysis and machine learning to
       database design.
     </p>
-    <p><em>This website is still in development</em></p>
 
     <h2 class="section-bar" id="experience">Experience</h2>
 
     <ul class="entries">
-      <li>
-        <p class="entry-title">Haefner Lab</p>
-        <p class="entry-meta">University of Rochester</p>
-        <!-- TODO(josh): description. Old placeholder was "TEST SUMMARY FOR UR HAEFNER LAB" -->
+      <li class="entry-row">
+        <div>
+          <p class="entry-title">Haefner Lab</p>
+          <p class="entry-meta">University of Rochester</p>
+          <!-- TODO(josh): description. Old placeholder was "TEST SUMMARY FOR UR HAEFNER LAB" -->
+        </div>
+        <img class="entry-logo" src="images/urochester.png" alt="University of Rochester logo">
       </li>
-      <li>
-        <p class="entry-title">Fifer Lab</p>
-        <p class="entry-meta">Columbia University &amp; NYSPI</p>
-        <!-- TODO(josh): description. Old placeholder was "TEST SUMMARY FOR FIFER LAB" -->
+      <li class="entry-row">
+        <div>
+          <p class="entry-title">Fifer Lab</p>
+          <p class="entry-meta">Columbia University &amp; NYSPI</p>
+          <!-- TODO(josh): description. Old placeholder was "TEST SUMMARY FOR FIFER LAB" -->
+        </div>
+        <img class="entry-logo entry-logo--lg" src="images/cu_nyspi.png" alt="Columbia University and NYSPI logo">
       </li>
-      <li>
-        <p class="entry-title">KOSEC &mdash; Kodari Securities</p>
-        <!-- TODO(josh): description. Old placeholder was "TEST SUMMARY FOR KOSEC" -->
+      <li class="entry-row">
+        <div>
+          <p class="entry-title">KOSEC &mdash; Kodari Securities</p>
+          <!-- TODO(josh): description. Old placeholder was "TEST SUMMARY FOR KOSEC" -->
+        </div>
+        <img class="entry-logo" src="images/kosec.jpg" alt="KOSEC Kodari Securities logo">
       </li>
     </ul>
 
@@ -74,35 +82,34 @@
       <li>
         <p class="entry-title">This website!</p>
         <p class="entry-body">
-          I used HTML for webpage structure, and CSS for styling. This has been an ongoing project
-          that is still in development. Any critiques or ideas are greatly appreciated.
+          I used HTML for webpage structure, and CSS for styling.
         </p>
       </li>
       <li>
         <p class="entry-title">Pneumonia Neural Network</p>
         <p class="entry-body">
-          Implemented a Convolutional Neural Network (TensorFlow) in python to detect if an x-ray of
-          one's chest indicates pneumonia; was able to increase model accuracy over time by 10% via
-          ensemble and boosting algorithms. Utilized Scikit-learn and Matplotlib for statistics
-          (loss, recall, etc.) as well as confusion matrix.
+          I implemented a Convolutional Neural Network (TensorFlow) in python to detect if an x-ray of
+          one's chest indicates pneumonia and was able to increase model accuracy over time by 10% via
+          ensemble and boosting algorithms. I Utilized Scikit-learn and Matplotlib for statistics
+          (loss, recall, etc.) as well as a confusion matrix.
         </p>
       </li>
       <li>
         <p class="entry-title">Hillside Inventory Database</p>
         <p class="entry-body">
-          Worked in team of 3 to create market inventory database using SQL and web-based
-          programming. Developed scalable database with real time inventory visibility for students,
+          I Worked in team of 3 to create a market inventory database using SQL and web-based
+          programming. I developed our scalable database with real time inventory visibility for students,
           workers, and suppliers.
         </p>
       </li>
       <li>
         <p class="entry-title">DReaM Lab Clustering Project</p>
         <p class="entry-body">
-          Independently analyzed a dataset on trust in chatbots (CBs), message boards (MBs), and
-          humans concerning personal questions. Implemented self-led exploratory analysis as well as
+          I independently analyzed a dataset on trust in chatbots (CBs), message boards (MBs), and
+          humans concerning personal questions. I also implemented self-led exploratory analysis as well as
           Machine Learning models to create a Jupyter Notebook with visualizations using Matplotlib
-          and Pandas. Utilized rand score from K-means Clustering model (Scikit-learn) to compare
-          different 3 and 4 cluster solutions for 200 survey participants; found that rand-scores
+          and Pandas. The rand score from K-means Clustering model (Scikit-learn) was used to compare
+          different 3 and 4 cluster solutions for 200 survey participants. I found that rand-scores
           between 0.8 and 1 showed different clusters put similar amounts of trust in CBs, MBs and
           humans for questions.
         </p>
@@ -110,9 +117,9 @@
       <li>
         <p class="entry-title">Weak Signal Propagation Reporter Regression Analysis</p>
         <p class="entry-body">
-          Analyzed dataset on radio signals from calls that were both transmitted and received; EDA
+          I analyzed dataset on radio signals from calls that were both transmitted and received. Exploratory analysis was
           performed in R Markdown. Partitioned data (caret) was used to train and test linear
-          regression model; ggplot used for visualization. A mean squared and r-squared of 75.01 and
+          regression model and ggplot for visualization. A mean squared and r-squared of 75.01 and
           0.11 indicated poor model fit and that SNR variability was not explained well from test
           data.
         </p>
@@ -120,10 +127,10 @@
       <li>
         <p class="entry-title">Tumor Cell Regression Analysis</p>
         <p class="entry-body">
-          Analyzed dataset on tumor cell traits; exploratory data analysis done in Jupyter Notebook.
-          Notebook contained statistical outlier analysis and correlation map to use for logistic
-          regression model. Applied principal component analysis (PCA). Logistic regression model
-          implemented using Scikit-learn achieved 95% accuracy in predicting whether tumor cells are
+          I analyzed a dataset on tumor cell traits with exploratory data analysis done in a Jupyter Notebook.
+          The notebook contained statistical outlier analysis and a correlation map to use for a logistic
+          regression model. I applied principal component analysis (PCA). Logistic regression was
+          implemented using Scikit-learn and achieved 95% accuracy in predicting whether tumor cells are
           malignant or benign.
         </p>
       </li>
