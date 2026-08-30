@@ -1,317 +1,140 @@
 <!DOCTYPE html>
-<html lang = "en">
+<html lang="en">
 <head>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <meta charset = "UTF-8">
-    <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
-<title>Josh's Website</title>
-<link rel="stylesheet" href="styles.css">
-    <style>
-        .gradient-section {
-            background: linear-gradient(135deg, #000000, #6c84ad); 
-            height: 50vh; 
-            color: white;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 24px;
-        } 
-        ul {
-            list-style-type: none;
-            padding: 0;
-            }
-
-        li {
-            position: relative;
-            margin-bottom: 10px;
-            }
-
-        .summary {
-            display: none;
-            }
-
-        .modal {
-            display: none;             /* hidden by default */
-            position: fixed;           /* stay in place */
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.75); /* dim background */
-            backdrop-filter: blur(8px);
-            justify-content: center;
-            align-items: center;
-            z-index: 1000;
-            animation: fadeIn 0.3s ease;
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-        
-        .modal-content {
-            background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.95));
-            backdrop-filter: blur(20px);
-            color: #f1f5f9;
-            padding: 2.5rem;
-            border-radius: 20px;
-            max-width: 700px;
-            width: 85%;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.1);
-            position: relative;
-            line-height: 1.8;
-            animation: slideUp 0.3s ease;
-        }
-        
-        @keyframes slideUp {
-            from { 
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to { 
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        .logo { /*for now just keep general logo class*/
-            width: 60px;      
-            height: 60px;
-            object-fit: contain;
-            margin-bottom: 0.5rem;
-        }
-
-        #experiences ul, #projects ul {
-            display: flex;
-            flex-wrap: wrap;
-            list-style-type: none;
-            justify-content: center;
-            padding: 0;
-            margin: 0;
-        }
-
-        .project-name, .experience {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        width: 160px;
-        height: 160px;
-        border-radius: 16px;
-        background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(236, 72, 153, 0.15));
-        border: 1px solid rgba(255, 255, 255, 0.15);
-        backdrop-filter: blur(10px);
-        font-weight: 600;
-        font-size: 0.95rem;
-        text-align: center;
-        transition: all 0.3s ease;
-        box-sizing: border-box;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-        position: relative;
-        overflow: hidden;
-    }
-
-        .project-name::before, .experience::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: linear-gradient(135deg, rgba(99, 102, 241, 0.3), rgba(236, 72, 153, 0.3));
-            opacity: 0;
-            transition: opacity 0.3s ease;
-            z-index: -1;
-        }
-
-        .project-name:hover, .experience:hover {
-            transform: scale(1.08) translateY(-4px);
-            box-shadow: 0 12px 40px rgba(99, 102, 241, 0.4);
-            border-color: rgba(99, 102, 241, 0.5);
-        }
-
-        .project-name:hover::before, .experience:hover::before {
-            opacity: 1;
-        }
-
-        #experiences, #projects {
-            padding: 2rem 4rem;
-        }
-        #experiences li, #projects li {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        margin: 1.5rem;
-    }
-        
-        #projects li {
-            cursor: pointer;
-        }
-        
-        #experiences li {
-            cursor: default;
-        }
-        
-        #experiences .experience {
-            cursor: pointer;
-        }
-        html {
-        scroll-behavior: smooth;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Joshua Feld — data science student at the University of Rochester. Computational neuroscience and health informatics.">
+  <title>Joshua Feld</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
+<body id="top">
+<div class="page">
 
-<!--main page: section 1, about-->
-<body>
-    <div class="aurora-background">
-        <div class="aurora-orb aurora-orb-1"></div>
-        <div class="aurora-orb aurora-orb-2"></div>
-        <div class="aurora-orb aurora-orb-3"></div>
-    </div>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#experiences">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <aside class="sidebar">
+    <img class="photo" src="images/profile.jpg" alt="Joshua Feld">
+    <hr>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <hr>
+    <nav>
+      <a href="https://www.linkedin.com/in/joshua-feld-2b95a8271">LinkedIn</a>
+      <a href="https://github.com/joshfeld2928">GitHub</a>
+      <a href="mailto:joshfeld2928@gmail.com">Email</a>
+    </nav>
+    <hr>
+  </aside>
 
-<main>
-    <div id="about"> 
-        <img src = "images/linkprof.jpeg" alt = "Failed to Load Profile Picture" height = 270>
-        <p>
-        Welcome to my website! My name is Joshua, I am a data science student eager to pursue roles where I can leverage machine learning 
-        and mathematical modeling in real world applications such as the betterment of medical practices. 
-        Specifically, I have interests in Computational Neuroscience and Health Informatics.
+  <main class="content">
+    <h1>Joshua Feld</h1>
+    <p class="tagline">Data Science Student, University of Rochester</p>
+    <p class="tagline">Interests: Computational Neuroscience, Health Informatics</p>
+    <p class="updated">last updated: 2026-08-30</p>
+
+    <h2 class="section-bar" id="about">About</h2>
+
+    <p>
+      Welcome to my website! My name is Joshua, I am a data science student eager to pursue roles
+      where I can leverage machine learning and mathematical modeling in real world applications
+      such as the betterment of medical practices. Specifically, I have interests in Computational
+      Neuroscience and Health Informatics.
+    </p>
+    <p>
+      My projects and research experience span from statistical analysis and machine learning to
+      database design.
+    </p>
+    <p><em>This website is still in development</em></p>
+
+    <h2 class="section-bar" id="experience">Experience</h2>
+
+    <ul class="entries">
+      <li>
+        <p class="entry-title">Haefner Lab</p>
+        <p class="entry-meta">University of Rochester</p>
+        <!-- TODO(josh): description. Old placeholder was "TEST SUMMARY FOR UR HAEFNER LAB" -->
+      </li>
+      <li>
+        <p class="entry-title">Fifer Lab</p>
+        <p class="entry-meta">Columbia University &amp; NYSPI</p>
+        <!-- TODO(josh): description. Old placeholder was "TEST SUMMARY FOR FIFER LAB" -->
+      </li>
+      <li>
+        <p class="entry-title">KOSEC &mdash; Kodari Securities</p>
+        <!-- TODO(josh): description. Old placeholder was "TEST SUMMARY FOR KOSEC" -->
+      </li>
+    </ul>
+
+    <h2 class="section-bar" id="projects">Projects</h2>
+
+    <ul class="entries">
+      <li>
+        <p class="entry-title">This website!</p>
+        <p class="entry-body">
+          I used HTML for webpage structure, and CSS for styling. This has been an ongoing project
+          that is still in development. Any critiques or ideas are greatly appreciated.
         </p>
-        <p style="margin-top: 1.5rem;">
-        My projects and research experience span from statistical analysis and machine learning to database design.
+      </li>
+      <li>
+        <p class="entry-title">Pneumonia Neural Network</p>
+        <p class="entry-body">
+          Implemented a Convolutional Neural Network (TensorFlow) in python to detect if an x-ray of
+          one's chest indicates pneumonia; was able to increase model accuracy over time by 10% via
+          ensemble and boosting algorithms. Utilized Scikit-learn and Matplotlib for statistics
+          (loss, recall, etc.) as well as confusion matrix.
         </p>
-        <p style="margin-top: 1.5rem; font-style: italic; opacity: 0.7;">
-        This website is still in development
+      </li>
+      <li>
+        <p class="entry-title">Hillside Inventory Database</p>
+        <p class="entry-body">
+          Worked in team of 3 to create market inventory database using SQL and web-based
+          programming. Developed scalable database with real time inventory visibility for students,
+          workers, and suppliers.
         </p>
-    </div>
+      </li>
+      <li>
+        <p class="entry-title">DReaM Lab Clustering Project</p>
+        <p class="entry-body">
+          Independently analyzed a dataset on trust in chatbots (CBs), message boards (MBs), and
+          humans concerning personal questions. Implemented self-led exploratory analysis as well as
+          Machine Learning models to create a Jupyter Notebook with visualizations using Matplotlib
+          and Pandas. Utilized rand score from K-means Clustering model (Scikit-learn) to compare
+          different 3 and 4 cluster solutions for 200 survey participants; found that rand-scores
+          between 0.8 and 1 showed different clusters put similar amounts of trust in CBs, MBs and
+          humans for questions.
+        </p>
+      </li>
+      <li>
+        <p class="entry-title">Weak Signal Propagation Reporter Regression Analysis</p>
+        <p class="entry-body">
+          Analyzed dataset on radio signals from calls that were both transmitted and received; EDA
+          performed in R Markdown. Partitioned data (caret) was used to train and test linear
+          regression model; ggplot used for visualization. A mean squared and r-squared of 75.01 and
+          0.11 indicated poor model fit and that SNR variability was not explained well from test
+          data.
+        </p>
+      </li>
+      <li>
+        <p class="entry-title">Tumor Cell Regression Analysis</p>
+        <p class="entry-body">
+          Analyzed dataset on tumor cell traits; exploratory data analysis done in Jupyter Notebook.
+          Notebook contained statistical outlier analysis and correlation map to use for logistic
+          regression model. Applied principal component analysis (PCA). Logistic regression model
+          implemented using Scikit-learn achieved 95% accuracy in predicting whether tumor cells are
+          malignant or benign.
+        </p>
+      </li>
+    </ul>
 
-    <div id="experiences">
-        <h2>Experience</h2>
-            <ul>
-                <li>
-                   <div class="experience">Haefner Lab, UR</div>
-                   <div class="summary">TEST SUMMARY FOR UR HAEFNER LAB</div>
-                </li>
-                <li>
-                    <div class="experience">Fifer Lab, CU & NYSPI</div>
-                    <div class="summary">TEST SUMMARY FOR FIFER LAB</div>
-                </li>
-                <li>
-                    <div class="experience">KOSEC-Kodari Securities</div>
-                    <div class="summary">TEST SUMMARY FOR KOSEC</div>
-                </li>
-            </ul>
-    </div>
+    <h2 class="section-bar" id="contact">Contact</h2>
 
-<!--main page: section 2, projects-->
-    <div id="projects">
-        <h2>Projects</h2>
-            <ul>
-                <li>
-                    <span class="project-name">This website!</span>
-                    <div class="summary">
-                        I used HTML for webpage structure, and CSS for styling. This has been an ongoing project that is still in development. 
-                        Any critiques or ideas are greatly appreciated.
-                    </div>
-                </li> 
-                <li>
-                    <span class="project-name">Pneumonia Neural Network</span>
-                    <div class="summary">
-                        Implemented a Convolutional Neural Network (TensorFlow) in python to detect if an x-ray of one’s chest indicates pneumonia; was able to increase model accuracy over time by 10% via ensemble and boosting algorithms.
-                        Utilized Scikit-learn and Matplotlib for statistics (loss, recall, etc.) as well as confusion matrix.
-                    </div>
-                </li>
-                <li>
-                    <span class="project-name">Hillside Inventory Database</span>
-                    <div class="summary">
-                        Worked in team of 3 to create market inventory database using SQL and web-based programming.
-                        Developed scalable database with real time inventory visibility for students, workers, and suppliers. 
-                    </div>
-                </li>
-                <li>
-                    <span class="project-name">DReaM Lab Clustering Project</span>
-                    <div class="summary">
-                        Independently analyzed a dataset on trust in chatbots (CBs), message boards (MBs), and humans concerning personal questions. 
-                        Implemented self-led exploratory analysis as well as Machine Learning models to create a Jupyter Notebook with visualizations using Matplotlib and Pandas. 
-                        Utilized rand score from K-means Clustering model (Scikit-learn) to compare different 3 and 4 cluster solutions for 200 survey participants; found that rand-scores between 0.8 and 1 showed different clusters put similar amounts of trust in CBs, MBs and humans for questions.
+    <p>Email: <a href="mailto:joshfeld2928@gmail.com">joshfeld2928@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/joshua-feld-2b95a8271">LinkedIn</a></p>
+  </main>
 
-                    </div>
-                </li>
-                <li>
-                    <span class="project-name">Weak Signal Propogation Reporter Regression Analysis</span>
-                    <div class="summary">
-                        Analyzed dataset on radio signals from calls that were both transmitted and received; EDA performed in R Markdown.
-                        Partitioned data (caret) was used to train and test linear regression model; ggplot used for visualization.
-                        A means squared and r-squared of 75.01 and 0.11 indicated poor model fit and that SNR variability was not explained well from test data.
-                    </div>
-                </li>
-                <li>
-                    <span class="project-name">Tumor Cell Regression Analysis</span>
-                    <div class="summary">
-                        Analyzed dataset on tumor cell traits; exploratory data analysis done in Jupyter Notebook.
-                        Notebook contained statistical outlier analysis and correlation map to use for logistic regression model.
-                        Applied principial component analysis (PCA).
-                        Logistic regression model implemented using Scikit-learn achieved 95% accuracy in predicting whether tumor cells are malignant or benign.
-
-                    </div>
-                </li>
-            </ul>
-    </div>
-
-    <div id="contact">
-        <h2>Contact</h2>
-        <p style="font-size: 1.1rem; margin: 1.5rem 0;">Email: <a href="mailto:joshfeld2928@gmail.com" style="text-decoration: none;">joshfeld2928@gmail.com</a></p>
-        <p style="font-size: 1.1rem;"><a href="https://www.linkedin.com/in/joshua-feld-2b95a8271?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BWOximt4QQQO8I8KUjWQMFq%3D%3D">LinkedIn Profile</a></p>
-    </div>
-</main>
-
-<div class="modal" id="modal">
-    <div class="modal-content" id="modal-content"></div>
 </div>
-
-<script>
-    const projects = document.querySelectorAll('#projects li');
-    const modal = document.getElementById('modal');
-    const modalContent = document.getElementById('modal-content');
-
-    projects.forEach(project => {
-        project.addEventListener('click', () => {
-            const summary = project.querySelector('.summary');
-            if (summary) {
-                modalContent.innerHTML = summary.innerHTML;   // put summary in modal
-                modal.style.display = 'flex';        // show modal
-            }
-        });
-    });
-
-    const experiences = document.querySelectorAll('#experiences .experience');
-    experiences.forEach(experience => {
-        experience.addEventListener('click', (e) => {
-            e.stopPropagation();
-            const li = experience.closest('li');
-            const summary = li.querySelector('.summary');
-            if (summary) {
-                modalContent.innerHTML = summary.innerHTML;   // put summary in modal
-                modal.style.display = 'flex';        // show modal
-            }
-        });
-    });
-
-    modal.addEventListener('click', (e) => {
-        if (e.target === modal) {
-            modal.style.display = 'none';
-        }
-    });
-</script>
 </body>
 </html>
